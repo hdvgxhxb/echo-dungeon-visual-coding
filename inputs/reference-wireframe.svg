@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" role="img" aria-labelledby="title desc">
+  <title id="title">回声地牢 · 界面参考线框</title>
+  <desc id="desc">原创低保真布局参考：左侧游戏画布，右侧状态与设置面板，顶部为品牌栏。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#08101f"/>
+      <stop offset="1" stop-color="#111d35"/>
+    </linearGradient>
+    <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#99f6e4"/>
+      <stop offset="1" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#93c5fd" stroke-opacity=".07"/>
+    </pattern>
+    <style>
+      .label { font: 700 15px 'Microsoft YaHei', sans-serif; fill: #cbd5e1; letter-spacing: .04em; }
+      .muted { font: 12px 'Microsoft YaHei', sans-serif; fill: #7f95b7; }
+      .title { font: 700 30px 'Microsoft YaHei', sans-serif; fill: #eff7ff; letter-spacing: .08em; }
+      .h { font: 700 17px 'Microsoft YaHei', sans-serif; fill: #dbeafe; }
+      .cyan { fill: #5eead4; }
+      .gold { fill: #fbbf24; }
+      .line { fill: none; stroke: #93c5fd; stroke-opacity: .22; stroke-width: 1.5; }
+      .panel { fill: #0f1a2e; stroke: #93c5fd; stroke-opacity: .19; stroke-width: 1.5; }
+      .soft { fill: #07101e; stroke: #93c5fd; stroke-opacity: .12; stroke-width: 1; }
+      .call { fill: #5eead4; font: 700 11px 'Microsoft YaHei', sans-serif; }
+      .call-line { stroke: #5eead4; stroke-width: 1.3; stroke-dasharray: 4 4; opacity: .65; }
+    </style>
+  </defs>
+
+  <rect width="1280" height="800" fill="url(#bg)"/>
+  <rect width="1280" height="800" fill="url(#grid)"/>
+
+  <!-- Header -->
+  <rect x="34" y="28" width="54" height="54" rx="17" fill="url(#mint)"/>
+  <path d="M61 38 L66 52 L80 57 L66 62 L61 76 L56 62 L42 57 L56 52 Z" fill="#06383a"/>
+  <text x="104" y="43" class="muted" letter-spacing="1.5">ECHO DUNGEON / 交互线框 · 1280×720 基准</text>
+  <text x="103" y="75" class="title">回声地牢</text>
+  <rect x="1086" y="38" width="159" height="34" rx="17" fill="#111a2b" stroke="#fbbf24" stroke-opacity=".3"/>
+  <text x="1100" y="60" class="muted" style="fill:#fde68a;font-weight:700">Visual Coding · 中等</text>
+
+  <!-- Left stage panel -->
+  <rect x="34" y="102" width="722" height="664" rx="25" class="panel"/>
+  <circle cx="64" cy="131" r="5" fill="#5eead4"/>
+  <text x="78" y="136" class="label">地牢实时画面</text>
+  <rect x="488" y="116" width="127" height="28" rx="9" class="soft"/>
+  <text x="500" y="135" class="muted">难度 · 15×15</text>
+  <rect x="624" y="116" width="112" height="28" rx="9" class="soft"/>
+  <text x="639" y="135" class="muted">种子 7</text>
+
+  <!-- Canvas bounds and annotation lines -->
+  <rect x="68" y="164" width="620" height="552" rx="19" fill="#07101e" stroke="#7dd3fc" stroke-opacity=".22" stroke-width="1.5"/>
+  <rect x="94" y="187" width="568" height="492" rx="12" fill="#0a1425" stroke="#7dd3fc" stroke-opacity=".12"/>
+  <text x="94" y="716" class="muted">← Canvas 内部绘制迷宫、角色、面包屑与回声光迹（逻辑坐标 900×900，自适应缩放）</text>
+
+  <!-- Abstract maze cells representing the drawing layer -->
+  <g fill="#1a3150" stroke="#7dd3fc" stroke-opacity=".12">
+    <rect x="130" y="213" width="36" height="36" rx="7"/><rect x="171" y="213" width="36" height="36" rx="7"/><rect x="212" y="213" width="36" height="36" rx="7"/><rect x="253" y="213" width="36" height="36" rx="7"/>
+    <rect x="130" y="254" width="36" height="36" rx="7"/><rect x="294" y="254" width="36" height="36" rx="7"/><rect x="499" y="254" width="36" height="36" rx="7"/>
+    <rect x="130" y="336" width="36" height="36" rx="7"/><rect x="212" y="336" width="36" height="36" rx="7"/><rect x="294" y="336" width="36" height="36" rx="7"/><rect x="376" y="336" width="36" height="36" rx="7"/><rect x="499" y="336" width="36" height="36" rx="7"/><rect x="581" y="336" width="36" height="36" rx="7"/>
+    <rect x="130" y="377" width="36" height="36" rx="7"/><rect x="294" y="377" width="36" height="36" rx="7"/><rect x="376" y="377" width="36" height="36" rx="7"/><rect x="499" y="377" width="36" height="36" rx="7"/>
+    <rect x="130" y="418" width="36" height="36" rx="7"/><rect x="212" y="418" width="36" height="36" rx="7"/><rect x="294" y="418" width="36" height="36" rx="7"/><rect x="376" y="418" width="36" height="36" rx="7"/><rect x="458" y="418" width="36" height="36" rx="7"/><rect x="581" y="418" width="36" height="36" rx="7"/>
+    <rect x="130" y="459" width="36" height="36" rx="7"/><rect x="458" y="459" width="36" height="36" rx="7"/>
+    <rect x="130" y="500" width="36" height="36" rx="7"/><rect x="212" y="500" width="36" height="36" rx="7"/><rect x="294" y="500" width="36" height="36" rx="7"/><rect x="458" y="500" width="36" height="36" rx="7"/><rect x="581" y="500" width="36" height="36" rx="7"/>
+    <rect x="130" y="541" width="36" height="36" rx="7"/><rect x="376" y="541" width="36" height="36" rx="7"/><rect x="458" y="541" width="36" height="36" rx="7"/><rect x="581" y="541" width="36" height="36" rx="7"/>
+    <rect x="130" y="582" width="36" height="36" rx="7"/><rect x="171" y="582" width="36" height="36" rx="7"/><rect x="253" y="582" width="36" height="36" rx="7"/><rect x="376" y="582" width="36" height="36" rx="7"/><rect x="458" y="582" width="36" height="36" rx="7"/>
+    <rect x="130" y="623" width="36" height="36" rx="7"/><rect x="253" y="623" width="36" height="36" rx="7"/><rect x="376" y="623" width="36" height="36" rx="7"/><rect x="581" y="623" width="36" height="36" rx="7"/>
+  </g>
+  <!-- Start and goal markers -->
+  <circle cx="148" cy="231" r="10" fill="#34d399" fill-opacity=".22" stroke="#34d399" stroke-width="2"/>
+  <circle cx="148" cy="231" r="4" fill="#34d399"/>
+  <circle cx="599" cy="641" r="20" fill="#f59e0b" fill-opacity=".18"/>
+  <rect x="588" y="630" width="22" height="22" rx="5" transform="rotate(45 599 641)" fill="#fbbf24" stroke="#fef3c7" stroke-width="2"/>
+  <!-- Trail, hero, echo path -->
+  <g fill="#5eead4" fill-opacity=".55"><circle cx="148" cy="272" r="3.5"/><circle cx="189" cy="272" r="3.5"/><circle cx="230" cy="272" r="3.5"/><circle cx="271" cy="272" r="3.5"/><circle cx="312" cy="272" r="3.5"/><circle cx="353" cy="272" r="3.5"/></g>
+  <path d="M148 231 H189 V354 H271 V477 H353 V518 H435 V641 H599" fill="none" stroke="#fbbf24" stroke-opacity=".65" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 13"/>
+  <circle cx="312" cy="395" r="20" fill="#22d3ee" fill-opacity=".2"/>
+  <circle cx="312" cy="395" r="13" fill="#67e8f9" stroke="#ecfeff" stroke-width="2"/>
+  <circle cx="307" cy="390" r="3.5" fill="#fff"/>
+  <circle cx="685" cy="243" r="1.5" fill="#5eead4"/><path d="M685 243 H745" class="call-line"/><text x="751" y="247" class="call">← 回声路径（限时 1.8s）</text>
+  <path d="M84 402 H60 V249 H130" class="call-line"/><text x="82" y="390" class="call" style="fill:#fde68a">角色 + 面包屑</text>
+  <text x="82" y="737" class="muted">可复现：URL ?seed=7&amp;difficulty=normal；改变种子或难度即生成新关卡</text>
+
+  <!-- Right status card -->
+  <rect x="742" y="102" width="504" height="230" rx="23" class="panel"/>
+  <text x="764" y="138" class="h">探险记录</text>
+  <rect x="1143" y="119" width="83" height="26" rx="13" fill="#0d3d3b" stroke="#5eead4" stroke-opacity=".3"/>
+  <text x="1154" y="137" class="muted" style="fill:#5eead4">正在探索</text>
+  <g>
+    <rect x="762" y="153" width="118" height="52" rx="11" class="soft"/><text x="773" y="171" class="muted">步数</text><text x="773" y="195" class="h cyan">0</text>
+    <rect x="889" y="153" width="118" height="52" rx="11" class="soft"/><text x="900" y="171" class="muted">用时</text><text x="900" y="195" class="h" style="fill:#fde68a">00:00.0</text>
+    <rect x="762" y="213" width="118" height="52" rx="11" class="soft"/><text x="773" y="231" class="muted">回声提示</text><text x="773" y="255" class="h cyan">0</text>
+    <rect x="889" y="213" width="118" height="52" rx="11" class="soft"/><text x="900" y="231" class="muted">理论最短路</text><text x="900" y="255" class="h">—</text>
+    <rect x="762" y="281" width="236" height="34" rx="10" fill="#3b2a18" stroke="#fbbf24" stroke-opacity=".27"/><text x="781" y="303" class="muted" style="fill:#fef3c7;font-weight:700">H  点亮最短路径</text>
+  </g>
+  <g stroke="#7dd3fc" stroke-opacity=".24" fill="#0f1e36">
+    <rect x="1020" y="213" width="30" height="30" rx="8"/><rect x="1020" y="247" width="30" height="30" rx="8"/><rect x="1054" y="247" width="30" height="30" rx="8"/><rect x="1088" y="247" width="30" height="30" rx="8"/>
+  </g>
+  <text x="1032" y="234" class="muted">↑</text><text x="1032" y="268" class="muted">←</text><text x="1066" y="268" class="muted">↓</text><text x="1100" y="268" class="muted">→</text>
+  <text x="976" y="303" class="muted">触控方向盘</text>
+
+  <!-- Right settings card -->
+  <rect x="742" y="344" width="504" height="222" rx="23" class="panel"/>
+  <text x="764" y="378" class="h">地牢工坊</text>
+  <text x="765" y="412" class="muted">难度</text>
+  <rect x="818" y="390" width="174" height="36" rx="10" class="soft"/><text x="831" y="413" class="muted" style="fill:#dbeafe">探险家 · 15×15  ▾</text>
+  <text x="765" y="458" class="muted">种子</text>
+  <rect x="818" y="436" width="112" height="36" rx="10" class="soft"/><text x="831" y="459" class="muted" style="fill:#dbeafe">20261227</text>
+  <rect x="762" y="494" width="230" height="44" rx="12" fill="url(#mint)"/><text x="802" y="521" style="fill:#06383a;font:700 15px 'Microsoft YaHei',sans-serif">生成新迷宫</text>
+  <rect x="1002" y="494" width="220" height="44" rx="12" class="soft"/><text x="1043" y="521" class="label" style="font-size:14px">重走当前  R</text>
+  <text x="764" y="557" class="muted">种子与难度可写入 URL；同种子必定生成同一迷宫</text>
+
+  <!-- Legend / notes -->
+  <circle cx="764" cy="591" r="5" fill="#34d399"/><text x="779" y="596" class="muted">塔门起点</text>
+  <circle cx="883" cy="591" r="5" fill="#fbbf24"/><text x="898" y="596" class="muted">回声之门</text>
+  <circle cx="997" cy="591" r="5" fill="#67e8f9"/><text x="1012" y="596" class="muted">你</text>
+  <text x="764" y="641" class="call">验收钩子：data-dir 方向盘 · H 提示 · R 重走 · 第一步启动计时 · 到终点即停</text>
+  <text x="764" y="665" class="muted">状态由 window.EchoDungeon.getState() 以只读快照暴露，供复核脚本观察。</text>
+
+  <path d="M34 782 H1246" class="line"/>
+  <text x="70" y="798" class="muted" style="font-size:10px">原创线框参考输入 · Echo Dungeon / Visual Coding 中等 · 与本项目源码一同采用 MIT 许可</text>
+</svg>

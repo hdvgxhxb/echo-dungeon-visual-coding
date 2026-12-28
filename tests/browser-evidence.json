@@ -1,0 +1,281 @@
+{
+  "status": "PASS",
+  "app": "http://127.0.0.1:8765/?seed=7&difficulty=normal",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "layout": {
+    "innerWidth": 1280,
+    "innerHeight": 720,
+    "scrollWidth": 1280,
+    "scrollHeight": 720,
+    "ready": "true",
+    "rects": {
+      "board": {
+        "x": 226,
+        "y": 123,
+        "width": 475,
+        "height": 475,
+        "inViewport": true
+      },
+      "mazeCanvas": {
+        "x": 227,
+        "y": 124,
+        "width": 473,
+        "height": 473,
+        "inViewport": true
+      },
+      "statusText": {
+        "x": 885,
+        "y": 267,
+        "width": 306,
+        "height": 28,
+        "inViewport": true
+      },
+      "hintBtn": {
+        "x": 885,
+        "y": 225,
+        "width": 190,
+        "height": 34,
+        "inViewport": true
+      },
+      "difficulty": {
+        "x": 935,
+        "y": 366,
+        "width": 256,
+        "height": 32,
+        "inViewport": true
+      },
+      "seedInput": {
+        "x": 935,
+        "y": 405,
+        "width": 256,
+        "height": 32,
+        "inViewport": true
+      },
+      "applyBtn": {
+        "x": 885,
+        "y": 446,
+        "width": 150,
+        "height": 36,
+        "inViewport": true
+      },
+      "restartBtn": {
+        "x": 1042,
+        "y": 446,
+        "width": 150,
+        "height": 36,
+        "inViewport": true
+      }
+    }
+  },
+  "initial_state": {
+    "seed": 7,
+    "difficulty": "normal",
+    "size": 15,
+    "player": {
+      "x": 1,
+      "y": 1
+    },
+    "start": {
+      "x": 1,
+      "y": 1
+    },
+    "goal": {
+      "x": 13,
+      "y": 13
+    },
+    "steps": 0,
+    "hintsUsed": 0,
+    "started": false,
+    "completed": false,
+    "elapsedMs": 0,
+    "optimalSteps": 56,
+    "stars": 0,
+    "trailLength": 1,
+    "hintActive": false,
+    "hintPathLength": 0
+  },
+  "after_wall_bump": {
+    "seed": 7,
+    "difficulty": "normal",
+    "size": 15,
+    "player": {
+      "x": 1,
+      "y": 1
+    },
+    "start": {
+      "x": 1,
+      "y": 1
+    },
+    "goal": {
+      "x": 13,
+      "y": 13
+    },
+    "steps": 0,
+    "hintsUsed": 0,
+    "started": false,
+    "completed": false,
+    "elapsedMs": 0,
+    "optimalSteps": 56,
+    "stars": 0,
+    "trailLength": 1,
+    "hintActive": false,
+    "hintPathLength": 0
+  },
+  "after_keyboard_step": {
+    "seed": 7,
+    "difficulty": "normal",
+    "size": 15,
+    "player": {
+      "x": 2,
+      "y": 1
+    },
+    "start": {
+      "x": 1,
+      "y": 1
+    },
+    "goal": {
+      "x": 13,
+      "y": 13
+    },
+    "steps": 1,
+    "hintsUsed": 0,
+    "started": true,
+    "completed": false,
+    "elapsedMs": 291,
+    "optimalSteps": 56,
+    "stars": 0,
+    "trailLength": 2,
+    "hintActive": false,
+    "hintPathLength": 0
+  },
+  "after_reset": {
+    "seed": 7,
+    "difficulty": "normal",
+    "size": 15,
+    "player": {
+      "x": 1,
+      "y": 1
+    },
+    "start": {
+      "x": 1,
+      "y": 1
+    },
+    "goal": {
+      "x": 13,
+      "y": 13
+    },
+    "steps": 0,
+    "hintsUsed": 0,
+    "started": false,
+    "completed": false,
+    "elapsedMs": 0,
+    "optimalSteps": 56,
+    "stars": 0,
+    "trailLength": 1,
+    "hintActive": false,
+    "hintPathLength": 0
+  },
+  "after_hint": {
+    "seed": 7,
+    "difficulty": "normal",
+    "size": 15,
+    "player": {
+      "x": 1,
+      "y": 1
+    },
+    "start": {
+      "x": 1,
+      "y": 1
+    },
+    "goal": {
+      "x": 13,
+      "y": 13
+    },
+    "steps": 0,
+    "hintsUsed": 1,
+    "started": false,
+    "completed": false,
+    "elapsedMs": 0,
+    "optimalSteps": 56,
+    "stars": 0,
+    "trailLength": 1,
+    "hintActive": true,
+    "hintPathLength": 57
+  },
+  "after_hint_expired": {
+    "seed": 7,
+    "difficulty": "normal",
+    "size": 15,
+    "player": {
+      "x": 1,
+      "y": 1
+    },
+    "start": {
+      "x": 1,
+      "y": 1
+    },
+    "goal": {
+      "x": 13,
+      "y": 13
+    },
+    "steps": 0,
+    "hintsUsed": 1,
+    "started": false,
+    "completed": false,
+    "elapsedMs": 0,
+    "optimalSteps": 56,
+    "stars": 0,
+    "trailLength": 1,
+    "hintActive": false,
+    "hintPathLength": 57
+  },
+  "completion": {
+    "seed": 7,
+    "difficulty": "normal",
+    "size": 15,
+    "player": {
+      "x": 13,
+      "y": 13
+    },
+    "start": {
+      "x": 1,
+      "y": 1
+    },
+    "goal": {
+      "x": 13,
+      "y": 13
+    },
+    "steps": 56,
+    "hintsUsed": 0,
+    "started": true,
+    "completed": true,
+    "elapsedMs": 554.6999999284744,
+    "optimalSteps": 56,
+    "stars": 3,
+    "trailLength": 57,
+    "hintActive": false,
+    "hintPathLength": 0
+  },
+  "timer_was_frozen": true,
+  "move_after_completion": false,
+  "after_play_again_seed": 1025555898,
+  "after_difficulty_change": {
+    "difficulty": "easy",
+    "size": 11
+  },
+  "after_seed_apply": {
+    "seed": 123,
+    "difficulty": "easy"
+  },
+  "after_dpad_click_steps": 1,
+  "external_requests": [],
+  "console_errors": [],
+  "screenshots": [
+    "01-initial-1280x720.png",
+    "02-hint-active-1280x720.png",
+    "03-completed-1280x720.png"
+  ]
+}

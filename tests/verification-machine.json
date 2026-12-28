@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-12-28T07:31:47+00:00",
+  "finished_utc": "2026-12-28T07:31:47+00:00",
+  "python_verifier": "tests/verify.py (stdlib only)",
+  "independent_bfs_vectors_checked": 90,
+  "assertions_passed": 9884,
+  "javascript_regression": {
+    "status": "PASS",
+    "node": "node.exe",
+    "result": {
+      "status": "PASS",
+      "checks": 12750,
+      "generated_levels": 90,
+      "total_generation_ms": 12.197,
+      "slowest_level_ms": 0.472
+    }
+  },
+  "note": "BFS distances and shortest paths were checked with a separate Python implementation. See VERIFICATION.md for browser interaction evidence."
+}
